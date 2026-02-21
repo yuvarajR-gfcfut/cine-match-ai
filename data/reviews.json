@@ -1,0 +1,253 @@
+[
+  {
+    "id": "4e3b4568-2c76-4177-ae4f-cec9c357389c",
+    "user_id": "10a00104-3de5-425f-be59-a745de4b06a1",
+    "movie_id": "m1",
+    "rating": 5.0,
+    "text": "Great movie!",
+    "timestamp": "2026-02-14T01:34:06.870260"
+  },
+  {
+    "id": "d412cd6e-2b3e-435c-ba80-9f3e9945f7be",
+    "user_id": "01482cea-8dce-46e3-9237-dcdd72be50b8",
+    "movie_id": "m1",
+    "rating": 5.0,
+    "text": "Great movie!",
+    "timestamp": "2026-02-14T01:34:27.916523"
+  },
+  {
+    "id": "e7f14d2c-23d6-4a4f-bb96-a8ca857bf9dc",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m3",
+    "rating": 5.0,
+    "text": "hi",
+    "timestamp": "2026-02-14T01:53:36.438622"
+  },
+  {
+    "id": "162420ba-7f2c-44c2-808e-4ab8819746df",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m155",
+    "rating": 4.0,
+    "text": "hello",
+    "timestamp": "2026-02-14T02:15:05.179175"
+  },
+  {
+    "id": "277f5610-220e-4d3e-bc67-9b9795fd5704",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m156",
+    "rating": 4.0,
+    "text": "rjri",
+    "timestamp": "2026-02-14T02:15:28.834474"
+  },
+  {
+    "id": "b1da834f-7e0b-4a96-927e-018a5ac0445c",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m2",
+    "rating": 4.0,
+    "text": "hello\n",
+    "timestamp": "2026-02-14T02:26:16.942826"
+  },
+  {
+    "id": "74c4d138-0c95-4710-97a5-639f1400b4ed",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m2",
+    "rating": 4.0,
+    "text": "hello",
+    "timestamp": "2026-02-14T02:26:23.101812"
+  },
+  {
+    "id": "1cf96b26-969c-4430-934d-aad644b63d85",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m3",
+    "rating": 5.0,
+    "text": "helo",
+    "timestamp": "2026-02-14T02:31:15.965215"
+  },
+  {
+    "id": "adef9d02-318d-459d-934a-d7bcdf8388fc",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m3",
+    "rating": 2.0,
+    "text": "mhjh",
+    "timestamp": "2026-02-14T02:31:24.816759"
+  },
+  {
+    "id": "a9e2f07a-d3ad-437b-b688-78f641f5034a",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m150",
+    "rating": 4.0,
+    "text": "you are abitch",
+    "timestamp": "2026-02-14T02:45:11.019554"
+  },
+  {
+    "id": "daa7b383-25bd-4f67-988b-71b715321694",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m63",
+    "rating": 4.0,
+    "text": "hello",
+    "timestamp": "2026-02-14T02:45:39.009955"
+  },
+  {
+    "id": "8901da17-5e3d-4c96-bb3c-fa57c09ae0df",
+    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "movie_id": "m109",
+    "rating": 4.0,
+    "text": "hello",
+    "timestamp": "2026-02-14T02:46:00.664996"
+  },
+  {
+    "id": "55c74355-ace9-4c13-87d0-764153ba51d4",
+    "user_id": "81768b73-3683-465b-bc2c-074e67117c94",
+    "movie_id": "m1",
+    "rating": 5.0,
+    "text": "Absolutely brilliant masterpiece! The acting was top notch.",
+    "timestamp": "2026-02-21T11:14:43.300684",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "A visually stunning film with excellent acting.",
+    "is_sarcastic": false,
+    "sarcasm_confidence": 0.0,
+    "sarcasm_signals": [],
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    },
+    "keyword_highlights": [
+      {
+        "token": "absolutely",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "brilliant",
+        "influence": 1.0,
+        "type": "positive"
+      },
+      {
+        "token": "greaterpiece",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "the",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "acting",
+        "influence": 0.0,
+        "type": "aspect"
+      },
+      {
+        "token": "was",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "top",
+        "influence": 1.0,
+        "type": "positive"
+      },
+      {
+        "token": "notch",
+        "influence": 0.0,
+        "type": "neutral"
+      }
+    ],
+    "transformer_used": false
+  },
+  {
+    "id": "c04a726b-0aec-4525-a785-2e5e3393dc0d",
+    "user_id": "1a3ac47f-7377-4441-a0ae-62261beaa4b4",
+    "movie_id": "m3",
+    "rating": 5.0,
+    "text": "super movie i love this so much super story and music with acting",
+    "timestamp": "2026-02-21T11:22:38.145083",
+    "aspects": {
+      "story": "positive",
+      "music": "positive",
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "A heartwarming film with great storytelling, music, and acting.",
+    "is_sarcastic": false,
+    "sarcasm_confidence": 0.0,
+    "sarcasm_signals": [],
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    },
+    "keyword_highlights": [
+      {
+        "token": "super",
+        "influence": 1.0,
+        "type": "positive"
+      },
+      {
+        "token": "movie",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "i",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "love",
+        "influence": 1.0,
+        "type": "positive"
+      },
+      {
+        "token": "this",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "so",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "much",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "super",
+        "influence": 1.0,
+        "type": "positive"
+      },
+      {
+        "token": "story",
+        "influence": 0.0,
+        "type": "aspect"
+      },
+      {
+        "token": "and",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "music",
+        "influence": 0.0,
+        "type": "aspect"
+      },
+      {
+        "token": "with",
+        "influence": 0.0,
+        "type": "neutral"
+      },
+      {
+        "token": "acting",
+        "influence": 0.0,
+        "type": "aspect"
+      }
+    ],
+    "transformer_used": false
+  }
+]

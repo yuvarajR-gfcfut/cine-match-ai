@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pyjwt
+bcrypt
+scikit-learn
+pandas
+pytest
+python-dotenv
+httpx
+groq
+# Optional — uncomment to enable XLM-R/mBERT transformer layer (~2 GB download)
+# transformers
+# torch
+# sentencepiece

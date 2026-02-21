@@ -1,0 +1,50 @@
+[
+  {
+    "id": "14841213-b40c-497e-9940-b930332bdbbe",
+    "name": "Live Tester",
+    "email": "test_live_1771032832@example.com",
+    "password": "$2b$12$bWj5UcIKfi1nzJodsBuywuoPCzIalmjJ8mbmj0xNkzcmpUf89orT."
+  },
+  {
+    "id": "10a00104-3de5-425f-be59-a745de4b06a1",
+    "name": "Live Tester",
+    "email": "test_live_1771032846@example.com",
+    "password": "$2b$12$p4Da5e8d852ysEhoTKjmhukm4wnmhf0YPLrSw5zShaZC77XHHHUuC"
+  },
+  {
+    "id": "01482cea-8dce-46e3-9237-dcdd72be50b8",
+    "name": "Live Tester",
+    "email": "test_live_1771032867@example.com",
+    "password": "$2b$12$vDacgHEqQcUtjfl./DOoVuOCJKwkegEE/wE3Xa3YcYHXUH/YKMyuS"
+  },
+  {
+    "id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
+    "name": "manikanta",
+    "email": "seerapumanikanta6@gmail.com",
+    "password": "$2b$12$hGX/tqLjvUT1c3WM0Z2eneun.5lbz0GeULKIjpJa07V14q0vTKRNG"
+  },
+  {
+    "id": "73ebb28d-34ec-4037-9cc2-8fbf46dcb0fc",
+    "name": "Verification User",
+    "email": "verify_1771672393.2317572@test.com",
+    "password": "$2b$12$GVxAAxD9Vli.VraF8YGbJ.wQTZ5TwOojaLdr9dCq1vcEEBcqUAOoC"
+  },
+  {
+    "id": "c8f461aa-60a5-4c67-bba2-24703809fde9",
+    "name": "Verification User",
+    "email": "verify_1771672438.3058205@test.com",
+    "password": "$2b$12$SlJxirVX.87LrSNwMd8JEO4npZzgq3sDiRfB2ikbPzaC/tGr/NiBC"
+  },
+  {
+    "id": "81768b73-3683-465b-bc2c-074e67117c94",
+    "name": "Verification User",
+    "email": "verify_1771672482.3108096@test.com",
+    "password": "$2b$12$SjjVheDGWtfCspd6hOELZuUBLqDFvxQPc.Y75w08Be01peG0GwBs."
+  },
+  {
+    "id": "1a3ac47f-7377-4441-a0ae-62261beaa4b4",
+    "name": "manik",
+    "email": "seerapumanikanta5@gmail.com",
+    "password": "$2b$12$Ma02Rrz2m1T0JPI8.Yrq9um/.FKuCUBLbA6e590XAUMYZozSw2XYe"
+  }
+]
