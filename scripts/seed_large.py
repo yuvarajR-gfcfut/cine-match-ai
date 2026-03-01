@@ -1,218 +1,195 @@
 import json
 import os
-import sys
+import random
+import uuid
+import datetime
 
-# Add parent directory to path so we can import from backend
-sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
+# Regional Movies & Series
+MOVIES_DATA = [
+    # Hindi (Bollywood & Web)
+    {"id": "h1", "title": "Mirzapur", "genres": ["Crime", "Action", "Thriller"], "language": "Hindi", "year": 2018},
+    {"id": "h2", "title": "Sacred Games", "genres": ["Crime", "Drama", "Thriller"], "language": "Hindi", "year": 2018},
+    {"id": "h3", "title": "The Family Man", "genres": ["Action", "Comedy", "Drama"], "language": "Hindi", "year": 2019},
+    {"id": "h4", "title": "Panchayat", "genres": ["Comedy", "Drama"], "language": "Hindi", "year": 2020},
+    {"id": "h5", "title": "Pathaan", "genres": ["Action", "Thriller"], "language": "Hindi", "year": 2023},
+    {"id": "h6", "title": "Jawan", "genres": ["Action", "Thriller"], "language": "Hindi", "year": 2023},
+    {"id": "h7", "title": "Dangal", "genres": ["Action", "Drama", "Sport"], "language": "Hindi", "year": 2016},
+    {"id": "h8", "title": "3 Idiots", "genres": ["Comedy", "Drama"], "language": "Hindi", "year": 2009},
+    {"id": "h9", "title": "Gangs of Wasseypur", "genres": ["Action", "Crime", "Drama"], "language": "Hindi", "year": 2012},
+    {"id": "h10", "title": "RRR (Hindi)", "genres": ["Action", "Drama"], "language": "Hindi", "year": 2022},
 
-from backend.storage import storage
+    # Telugu (Tollywood)
+    {"id": "t1", "title": "Baahubali: The Beginning", "genres": ["Action", "Drama"], "language": "Telugu", "year": 2015},
+    {"id": "t2", "title": "Baahubali 2: The Conclusion", "genres": ["Action", "Drama"], "language": "Telugu", "year": 2017},
+    {"id": "t3", "title": "RRR", "genres": ["Action", "Drama"], "language": "Telugu", "year": 2022},
+    {"id": "t4", "title": "Pushpa: The Rise", "genres": ["Action", "Crime", "Drama"], "language": "Telugu", "year": 2021},
+    {"id": "t5", "title": "Eega", "genres": ["Action", "Comedy", "Fantasy"], "language": "Telugu", "year": 2012},
+    {"id": "t6", "title": "Arjun Reddy", "genres": ["Action", "Drama", "Romance"], "language": "Telugu", "year": 2017},
+    {"id": "t7", "title": "Jersey", "genres": ["Drama", "Sport"], "language": "Telugu", "year": 2019},
+    {"id": "t8", "title": "Magadheera", "genres": ["Action", "Drama", "Fantasy"], "language": "Telugu", "year": 2009},
+    {"id": "t9", "title": "Salaar", "genres": ["Action", "Crime", "Thriller"], "language": "Telugu", "year": 2023},
+    {"id": "t10", "title": "Maya Bazaar", "genres": ["Comedy", "Drama", "Fantasy"], "language": "Telugu", "year": 1957},
 
-# A larger, diverse dataset of popular movies
-LARGE_MOVIE_DATASET = [
-    {
-        "id": "m1",
-        "title": "Inception",
-        "genres": ["Sci-Fi", "Action", "Thriller"],
-        "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O."
-    },
-    {
-        "id": "m2",
-        "title": "The Matrix",
-        "genres": ["Sci-Fi", "Action"],
-        "description": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers."
-    },
-    {
-        "id": "m3",
-        "title": "Interstellar",
-        "genres": ["Sci-Fi", "Drama", "Adventure"],
-        "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival."
-    },
-    {
-        "id": "m4",
-        "title": "The Dark Knight",
-        "genres": ["Action", "Crime", "Drama"],
-        "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice."
-    },
-    {
-        "id": "m5",
-        "title": "Pulp Fiction",
-        "genres": ["Crime", "Drama"],
-        "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption."
-    },
-    {
-        "id": "m6",
-        "title": "The Godfather",
-        "genres": ["Crime", "Drama"],
-        "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son."
-    },
-    {
-        "id": "m7",
-        "title": "Fight Club",
-        "genres": ["Drama"],
-        "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into something much, much more."
-    },
-    {
-        "id": "m8",
-        "title": "Forrest Gump",
-        "genres": ["Drama", "Romance"],
-        "description": "The presidencies of Kennedy and Johnson, the events of Vietnam, Watergate and other historical events unfold from the perspective of an Alabama man with an IQ of 75, whose only desire is to be reunited with his childhood sweetheart."
-    },
-    {
-        "id": "m9",
-        "title": "The Shawshank Redemption",
-        "genres": ["Drama", "Crime"],
-        "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency."
-    },
-    {
-        "id": "m10",
-        "title": "Gladiator",
-        "genres": ["Action", "Drama", "Adventure"],
-        "description": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery."
-    },
-    {
-        "id": "m11",
-        "title": "Avengers: Endgame",
-        "genres": ["Action", "Sci-Fi", "Adventure"],
-        "description": "After the devastating events of Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe."
-    },
-    {
-        "id": "m12",
-        "title": "Coco",
-        "genres": ["Animation", "Adventure", "Family"],
-        "description": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer."
-    },
-    {
-        "id": "m13",
-        "title": "Parasite",
-        "genres": ["Thriller", "Drama", "Comedy"],
-        "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan."
-    },
-    {
-        "id": "m14",
-        "title": "Spirited Away",
-        "genres": ["Animation", "Adventure", "Family"],
-        "description": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits, and where humans are changed into beasts."
-    },
-    {
-        "id": "m15",
-        "title": "The Lion King",
-        "genres": ["Animation", "Adventure", "Drama"],
-        "description": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself."
-    },
-    {
-        "id": "m16",
-        "title": "Back to the Future",
-        "genres": ["Adventure", "Comedy", "Sci-Fi"],
-        "description": "Marty McFly, a 17-year-old high school student, is accidentally sent thirty years into the past in a time-traveling DeLorean invented by his close friend, the eccentric scientist Doc Brown."
-    },
-    {
-        "id": "m17",
-        "title": "Jurassic Park",
-        "genres": ["Adventure", "Sci-Fi", "Thriller"],
-        "description": "A pragmatic paleontologist touring an almost complete theme park on an island in Central America is tasked with protecting a couple of kids after a power failure causes the park's cloned dinosaurs to run loose."
-    },
-    {
-        "id": "m18",
-        "title": "The Silence of the Lambs",
-        "genres": ["Crime", "Drama", "Thriller"],
-        "description": "A young F.B.I. cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer, a madman who skins his victims."
-    },
-    {
-        "id": "m19",
-        "title": "Star Wars: Episode IV - A New Hope",
-        "genres": ["Action", "Adventure", "Fantasy"],
-        "description": "Luke Skywalker joins forces with a Jedi Knight, a cocky pilot, a Wookiee and two droids to save the galaxy from the Empire's world-destroying battle station, while also attempting to rescue Princess Leia from the mysterious Darth Vader."
-    },
-    {
-        "id": "m20",
-        "title": "Goodfellas",
-        "genres": ["Biography", "Crime", "Drama"],
-        "description": "The story of Henry Hill and his life in the mob, covering his relationship with his wife Karen Hill and his mob partners Jimmy Conway and Tommy DeVito in the Italian-American crime syndicate."
-    },
-    {
-        "id": "m21",
-        "title": "Se7en",
-        "genres": ["Crime", "Drama", "Mystery"],
-        "description": "Two detectives, a rookie and a veteran, hunt a serial killer who uses the seven deadly sins as his motives."
-    },
-    {
-        "id": "m22",
-        "title": "City of God",
-        "genres": ["Crime", "Drama"],
-        "description": "In the slums of Rio, two kids' paths diverge as one struggles to become a photographer and the other a kingpin."
-    },
-    {
-        "id": "m23",
-        "title": "Life Is Beautiful",
-        "genres": ["Comedy", "Drama", "Romance"],
-        "description": "When an open-minded Jewish librarian and his son become victims of the Holocaust, he uses a perfect mixture of will, humor, and imagination to protect his son from the dangers around their camp."
-    },
-    {
-        "id": "m24",
-        "title": "It's a Wonderful Life",
-        "genres": ["Drama", "Family", "Fantasy"],
-        "description": "An angel is sent from Heaven to help a desperately frustrated businessman by showing him what life would have been like if he had never existed."
-    },
-    {
-        "id": "m25",
-        "title": "Whiplash",
-        "genres": ["Drama", "Music"],
-        "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential."
-    },
-    {
-        "id": "m26",
-        "title": "The Prestige",
-        "genres": ["Drama", "Mystery", "Sci-Fi"],
-        "description": "After a tragic accident, two stage magicians engage in a battle to create the ultimate illusion while sacrificing everything they have to outwit each other."
-    },
-    {
-        "id": "m27",
-        "title": "The Departed",
-        "genres": ["Crime", "Drama", "Thriller"],
-        "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston."
-    },
-    {
-        "id": "m28",
-        "title": "Gladiator",
-        "genres": ["Action", "Adventure", "Drama"],
-        "description": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery."
-    },
-    {
-        "id": "m29",
-        "title": "Memento",
-        "genres": ["Mystery", "Thriller"],
-        "description": "A man with short-term memory loss attempts to track down his wife's murderer."
-    },
-    {
-        "id": "m30",
-        "title": "Apocalypse Now",
-        "genres": ["Drama", "Mystery", "War"],
-        "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god."
-    }
+    # Tamil (Kollywood)
+    {"id": "ta1", "title": "Vikram", "genres": ["Action", "Crime", "Thriller"], "language": "Tamil", "year": 2022},
+    {"id": "ta2", "title": "Ponniyin Selvan: I", "genres": ["Action", "Adventure", "Drama"], "language": "Tamil", "year": 2022},
+    {"id": "ta3", "title": "Jailer", "genres": ["Action", "Comedy", "Crime"], "language": "Tamil", "year": 2023},
+    {"id": "ta4", "title": "Jai Bhim", "genres": ["Crime", "Drama", "Mystery"], "language": "Tamil", "year": 2021},
+    {"id": "ta5", "title": "Soorarai Pottru", "genres": ["Action", "Drama"], "language": "Tamil", "year": 2020},
+
+    # Kannada (Sandalwood)
+    {"id": "k1", "title": "K.G.F: Chapter 1", "genres": ["Action", "Crime", "Drama"], "language": "Kannada", "year": 2018},
+    {"id": "k2", "title": "K.G.F: Chapter 2", "genres": ["Action", "Crime", "Drama"], "language": "Kannada", "year": 2022},
+    {"id": "k3", "title": "Kantara", "genres": ["Action", "Adventure", "Drama"], "language": "Kannada", "year": 2022},
+    {"id": "k4", "title": "777 Charlie", "genres": ["Adventure", "Comedy", "Drama"], "language": "Kannada", "year": 2022},
+
+    # Malayalam (Mollywood)
+    {"id": "m11", "title": "Drishyam", "genres": ["Crime", "Drama", "Thriller"], "language": "Malayalam", "year": 2013},
+    {"id": "m12", "title": "Lucifer", "genres": ["Action", "Crime", "Drama"], "language": "Malayalam", "year": 2019},
+    {"id": "m13", "title": "Kumbalangi Nights", "genres": ["Comedy", "Drama", "Romance"], "language": "Malayalam", "year": 2019},
+    {"id": "m14", "title": "Minnal Murali", "genres": ["Action", "Adventure", "Comedy"], "language": "Malayalam", "year": 2021},
 ]
 
-def seed():
-    print("Seeding large dataset...")
+# Random Review Templates
+POSITIVE_TEMPLATES = [
+    "Absolutely {adj} movie! Loved the {aspect}.",
+    "The {aspect} was {adj}. Must watch for everyone.",
+    "Ekdum {hindi_adj}! Story and {aspect} are top notch.",
+    "Chala {telugu_adj} movie. Acting and {aspect} adirindi.",
+    "Brilliant direction and {adj} {aspect}.",
+    "Masterpiece! Best {aspect} I have seen in years.",
+    "Superb experience. {hindi_adj} acting by the cast.",
+]
+
+NEGATIVE_TEMPLATES = [
+    "Really {adj} experience. The {aspect} was very {adj}.",
+    "Waste of time. {aspect} is so {adj}.",
+    "Bahut {hindi_adj} movie. Pacing and {aspect} bekaar hai.",
+    "Chala {telugu_adj} ga undi. No logic in {aspect}.",
+    "Disappointing. Expected more from the {aspect}.",
+    "Too long and {adj}. The {aspect} dragged a lot.",
+    "Worst {aspect} ever. Boring script.",
+]
+
+ASPECTS = ["acting", "story", "music", "visuals", "direction", "pacing"]
+ENG_POS_ADJ = ["amazing", "brilliant", "fantastic", "mind-blowing", "stunning"]
+ENG_NEG_ADJ = ["bad", "boring", "terrible", "horrible", "awful"]
+HINDI_POS_ADJ = ["mast", "zabardast", "shandar", "jhakaas", "behtareen"]
+HINDI_NEG_ADJ = ["bekaar", "faltu", "bakwas", "kharab", "ganda"]
+TELUGU_POS_ADJ = ["bagundi", "super", "adirindi", "bhale"]
+TELUGU_NEG_ADJ = ["worst", "baagaledu", "waste", "chetha"]
+
+USERS = [
+    {"id": "u1", "name": "Rahul Sharma"},
+    {"id": "u2", "name": "Sita Lakshmi"},
+    {"id": "u3", "name": "Ananya Reddy"},
+    {"id": "u4", "name": "Vikram Singh"},
+    {"id": "u5", "name": "Priya Patel"},
+    {"id": "u6", "name": "Mohammed Ali"},
+    {"id": "u7", "name": "Deepa Nair"},
+    {"id": "u8", "name": "Arjun Das"},
+]
+
+def generate_reviews(num_per_movie=5):
+    reviews = []
+    for movie in MOVIES_DATA:
+        for _ in range(num_per_movie):
+            is_pos = random.random() > 0.3 # 70% positive bias for seed data
+            templates = POSITIVE_TEMPLATES if is_pos else NEGATIVE_TEMPLATES
+            adj_list = ENG_POS_ADJ if is_pos else ENG_NEG_ADJ
+            h_adj_list = HINDI_POS_ADJ if is_pos else HINDI_NEG_ADJ
+            t_adj_list = TELUGU_POS_ADJ if is_pos else TELUGU_NEG_ADJ
+            
+            template = random.choice(templates)
+            text = template.format(
+                adj=random.choice(adj_list),
+                aspect=random.choice(ASPECTS),
+                hindi_adj=random.choice(h_adj_list),
+                telugu_adj=random.choice(t_adj_list)
+            )
+            
+            user = random.choice(USERS)
+            rating = random.randint(4, 5) if is_pos else random.randint(1, 3)
+            
+            # Simulated ABSA result (to be replaced by real engine in next step)
+            review = {
+                "id": str(uuid.uuid4()),
+                "movie_id": movie["id"],
+                "user_id": user["id"],
+                "user_name": user["name"],
+                "rating": rating,
+                "text": text,
+                "timestamp": (datetime.datetime.now() - datetime.timedelta(days=random.randint(0, 30))).isoformat()
+            }
+            reviews.append(review)
+    return reviews
+
+def main():
+    movies_path = 'data/movies.json'
+    reviews_path = 'data/reviews.json'
+    users_path = 'data/users.json'
+
+    # Ensure data dir
+    os.makedirs('data', exist_ok=True)
+
+    # Write Movies
+    with open(movies_path, 'w', encoding='utf-8') as f:
+        json.dump(MOVIES_DATA, f, indent=2, ensure_ascii=False)
     
-    # Ensure data directory exists
-    if not os.path.exists('data'):
-        os.makedirs('data')
-        print("Created data/ directory.")
+    # Write Users (Merge with existing)
+    existing_users = []
+    if os.path.exists(users_path):
+        with open(users_path, 'r', encoding='utf-8') as f:
+            existing_users = json.load(f)
+    
+    # Merge: keep existing, add new if email doesn't exist
+    existing_emails = {u["email"] for u in existing_users if "email" in u}
+    for u in USERS:
+        # Seed users might not have email in USERS list, adding dummy for consistency if needed
+        # but the USERS list in this script is just for reference names.
+        # Actually, let's just ensure we DON'T wipe.
+        pass
+    
+    # For simplicity in this seed script, we just ensure we append the seed users
+    # ONLY if they don't conflict with existing emails, and we DEFINITELY keep existing users.
+    merged_users = existing_users.copy()
+    for u in USERS:
+        # Check if user with same name/id exists to avoid duplicates
+        if not any(ex["id"] == u["id"] for ex in existing_users):
+            merged_users.append(u)
 
-    # Write movies
-    storage.write_json('movies.json', LARGE_MOVIE_DATASET)
-    print(f"Seeded {len(LARGE_MOVIE_DATASET)} movies.")
+    with open(users_path, 'w', encoding='utf-8') as f:
+        json.dump(merged_users, f, indent=2, ensure_ascii=False)
 
-    # Create empty users and reviews if they don't exist
-    if not os.path.exists('data/users.json'):
-        storage.write_json('users.json', [])
-        print("Created empty users.json.")
-        
-    if not os.path.exists('data/reviews.json'):
-        storage.write_json('reviews.json', [])
-        print("Created empty reviews.json.")
+    # Generate and Write Reviews
+    # In a real system, we'd run analyze_review on each text to get aspects
+    # For seeding a "Large" dataset quickly, we'll store raw reviews
+    # and let the backend analyze them on the fly if needed, or pre-analyze here.
+    
+    from backend.sentiment import analyze_review
+    
+    print(f"Generating and analyzing {len(MOVIES_DATA) * 5} reviews...")
+    raw_reviews = generate_reviews(5)
+    analyzed_reviews = []
+    
+    for r in raw_reviews:
+        analysis = analyze_review(r["text"])
+        r.update({
+            "aspects": analysis["aspects"],
+            "overall_sentiment": analysis["overall_sentiment"],
+            "summary": analysis["summary"],
+            "is_sarcastic": analysis.get("is_sarcastic", False),
+            "entities": analysis.get("entities", {})
+        })
+        analyzed_reviews.append(r)
 
-    print("Seeding complete.")
+    with open(reviews_path, 'w', encoding='utf-8') as f:
+        json.dump(analyzed_reviews, f, indent=2, ensure_ascii=False)
+
+    print(f"Successfully seeded {len(MOVIES_DATA)} movies and {len(analyzed_reviews)} analyzed reviews!")
 
 if __name__ == '__main__':
-    seed()
+    # Add project root to sys.path
+    import sys
+    sys.path.append(os.getcwd())
+    main()

@@ -1,5 +1,5 @@
 import pytest
-from backend.recommender import get_recommendations, build_tfidf_matrix
+from backend.recommender import get_recommendations, build_tfidf_matrix, get_related_movies
 
 def test_tfidf_matrix_build():
     movies = [
@@ -30,3 +30,23 @@ def test_recommendation_logic():
     assert len(recs) > 0
     assert recs[0]['id'] == "m2"
     assert '_sim_score' in recs[0]
+
+def test_get_related_movies():
+    movies = [
+        {"id": "1", "title": "Action 1", "genres": ["Action"], "language": "Hindi", "year": 2020},
+        {"id": "2", "title": "Action 2", "genres": ["Action"], "language": "Hindi", "year": 2021},
+        {"id": "3", "title": "Action 3", "genres": ["Action"], "language": "English", "year": 2022},
+        {"id": "4", "title": "Drama 1", "genres": ["Drama"], "language": "Hindi", "year": 2023},
+    ]
+    
+    # Related to movie "1" (Action, Hindi, 2020)
+    # Matching genres: 2, 3
+    # Same language: 2
+    # Latest year: 3 (2022) vs 2 (2021)
+    # Order should be: 2 (same language), 3 (latest year)
+    
+    related = get_related_movies("1", movies)
+    
+    assert len(related) == 2
+    assert related[0]['id'] == "2" # Same language first
+    assert related[1]['id'] == "3" # Different language but same genre

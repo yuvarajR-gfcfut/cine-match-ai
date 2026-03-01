@@ -142,3 +142,63 @@ def get_recommendations(user_id, user_reviews, movies, top_k=10, all_reviews=Non
     recommendations.sort(key=lambda m: m['_sim_score'], reverse=True)
     return recommendations
 
+def get_related_movies(movie_id, movies, top_k=8):
+    """
+    Finds movies related to the given movie_id based on improved genre overlap logic.
+    Requirements:
+    1. Exclude the selected movie itself.
+    2. If selected movie has "Action", recommended movies MUST have "Action".
+    3. Must have at least 2 matching genres total.
+    4. Sort by matching genre count (highest first), then by latest year.
+    5. Return top 8 results.
+    """
+    selected_movie = next((m for m in movies if m['id'] == movie_id), None)
+    if not selected_movie:
+        return []
+
+    selected_genres = set(selected_movie.get('genres', []))
+    has_action = "Action" in selected_genres
+
+    related_candidates = []
+    for m in movies:
+        if m['id'] == movie_id:
+            continue
+        
+        movie_genres = set(m.get('genres', []))
+        common_genres = selected_genres.intersection(movie_genres)
+        num_matches = len(common_genres)
+
+        # Constraint: At least 2 matches
+        if num_matches < 2:
+            continue
+        
+        # Constraint: Mandatory "Action" match if selected movie has "Action"
+        if has_action and "Action" not in movie_genres:
+            continue
+
+        # Add match count for sorting
+        m_with_meta = m.copy()
+        m_with_meta['_match_count'] = num_matches
+        related_candidates.append(m_with_meta)
+
+    def sort_key(m):
+        # Primary: number of matching genres
+        # Secondary: year
+        year = 0
+        try:
+            year = int(m.get('year', 0))
+        except (ValueError, TypeError):
+            pass
+        return (m['_match_count'], year)
+
+    # Sort DESCENDING by (match_count, year)
+    related_candidates.sort(key=sort_key, reverse=True)
+
+    # Remove temporary meta key before returning
+    results = []
+    for m in related_candidates[:top_k]:
+        m.pop('_match_count', None)
+        results.append(m)
+
+    return results
+

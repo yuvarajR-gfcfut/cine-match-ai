@@ -22,7 +22,12 @@ export default function Login() {
             login(response.data.user, response.data.token);
             navigate('/');
         } catch (err) {
-            setError(err.response?.data?.error || 'Login failed');
+            console.error('Login error detail:', err);
+            if (err.code === 'ERR_NETWORK') {
+                setError('Network error: Cannot reach backend server at localhost:5000. Please ensure the backend is running.');
+            } else {
+                setError(err.response?.data?.error || err.response?.data?.detail || 'Login failed');
+            }
         } finally {
             setLoading(false);
         }
@@ -106,7 +111,7 @@ export default function Login() {
                 </form>
 
                 <div className="mt-10 text-gray-400 text-sm">
-                    New to OTT Review? <Link to="/register" className="text-white hover:underline font-medium ml-1">Sign up now</Link>.
+                    New to CineMatch? <Link to="/register" className="text-white hover:underline font-medium ml-1">Sign up now</Link>.
                 </div>
             </motion.div>
         </div>

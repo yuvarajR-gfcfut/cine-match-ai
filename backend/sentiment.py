@@ -32,22 +32,32 @@ if os.getenv("GROQ_API_KEY"):
 # 1. Multilingual normalization: Hindi / Telugu sentiment words → English
 # ---------------------------------------------------------------------------
 HINGLISH_MAP = {
-    # Hindi positives
+    # Hindi & Common Slang
     'bahut acha': 'very good', 'bahut accha': 'very good', 'bahut badhiya': 'very good',
     'mast': 'great', 'zabardast': 'excellent', 'shandar': 'brilliant',
     'kamaal': 'amazing', 'behtareen': 'best', 'superb hai': 'superb',
     'ekdum': 'totally', 'bindaas': 'great', 'jhakaas': 'awesome',
-    # Hindi negatives
     'bahut bura': 'very bad', 'bekaar': 'terrible', 'faltu': 'useless',
     'bakwas': 'nonsense', 'kharab': 'bad', 'worst hai': 'worst',
     'bekar': 'worthless', 'ganda': 'awful', 'boring tha': 'was boring',
-    # Telugu positives
+    'kadak': 'excellent', 'paisa vasool': 'worth it', 'ghatiya': 'pathetic',
+    # Telugu
     'chala bagundi': 'very good', 'bagundi': 'good', 'super ga': 'super',
     'meeru': 'excellent', 'adirindi': 'amazing', 'bhale': 'nice',
-    'konchem': 'somewhat', 'chala': 'very',
-    # Telugu negatives
-    'chala worst': 'very bad', 'worst ga': 'very bad', 'baagaledu': 'not good',
-    'ledu': 'not there', 'waste ga': 'very wasteful',
+    'konchem': 'somewhat', 'chala': 'very', 'chala worst': 'very bad',
+    'worst ga': 'very bad', 'baagaledu': 'not good', 'ledu': 'not there',
+    'waste ga': 'very wasteful', 'arachakam': 'mind-blowing',
+    # Tamil
+    'nalla': 'good', 'romba nalla': 'very good', 'arumai': 'excellent',
+    'super-ah': 'super', 'mosam': 'bad', 'mokka': 'boring', 'semma': 'awesome',
+    # Kannada
+    'chennagide': 'good', 'tumba chennagide': 'very good', 'sakkat': 'amazing',
+    'olle': 'good', 'waste idhu': 'this is waste',
+    # Malayalam
+    'adipoli': 'awesome', 'polichu': 'brilliant', 'nallathaanu': 'it is good',
+    'bore': 'boring',
+    # Marathi
+    'lai bhari': 'excellent', 'ek nambar': 'top notch',
 }
 
 # Common SMS/slang normalization

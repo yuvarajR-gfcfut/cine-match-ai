@@ -23,7 +23,12 @@ export default function Register() {
             login(response.data.user, response.data.token);
             navigate('/');
         } catch (err) {
-            setError(err.response?.data?.error || 'Registration failed');
+            console.error('Registration error detail:', err);
+            if (err.code === 'ERR_NETWORK') {
+                setError('Network error: Cannot reach backend server at localhost:5000. Please ensure the backend is running.');
+            } else {
+                setError(err.response?.data?.error || err.response?.data?.detail || 'Registration failed');
+            }
         } finally {
             setLoading(false);
         }

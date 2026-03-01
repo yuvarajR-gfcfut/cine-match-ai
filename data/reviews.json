@@ -1,178 +1,3371 @@
 [
   {
-    "id": "4e3b4568-2c76-4177-ae4f-cec9c357389c",
-    "user_id": "10a00104-3de5-425f-be59-a745de4b06a1",
-    "movie_id": "m1",
-    "rating": 5.0,
-    "text": "Great movie!",
-    "timestamp": "2026-02-14T01:34:06.870260"
-  },
-  {
-    "id": "d412cd6e-2b3e-435c-ba80-9f3e9945f7be",
-    "user_id": "01482cea-8dce-46e3-9237-dcdd72be50b8",
-    "movie_id": "m1",
-    "rating": 5.0,
-    "text": "Great movie!",
-    "timestamp": "2026-02-14T01:34:27.916523"
-  },
-  {
-    "id": "e7f14d2c-23d6-4a4f-bb96-a8ca857bf9dc",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m3",
-    "rating": 5.0,
-    "text": "hi",
-    "timestamp": "2026-02-14T01:53:36.438622"
-  },
-  {
-    "id": "162420ba-7f2c-44c2-808e-4ab8819746df",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m155",
-    "rating": 4.0,
-    "text": "hello",
-    "timestamp": "2026-02-14T02:15:05.179175"
-  },
-  {
-    "id": "277f5610-220e-4d3e-bc67-9b9795fd5704",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m156",
-    "rating": 4.0,
-    "text": "rjri",
-    "timestamp": "2026-02-14T02:15:28.834474"
-  },
-  {
-    "id": "b1da834f-7e0b-4a96-927e-018a5ac0445c",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m2",
-    "rating": 4.0,
-    "text": "hello\n",
-    "timestamp": "2026-02-14T02:26:16.942826"
-  },
-  {
-    "id": "74c4d138-0c95-4710-97a5-639f1400b4ed",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m2",
-    "rating": 4.0,
-    "text": "hello",
-    "timestamp": "2026-02-14T02:26:23.101812"
-  },
-  {
-    "id": "1cf96b26-969c-4430-934d-aad644b63d85",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m3",
-    "rating": 5.0,
-    "text": "helo",
-    "timestamp": "2026-02-14T02:31:15.965215"
-  },
-  {
-    "id": "adef9d02-318d-459d-934a-d7bcdf8388fc",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m3",
-    "rating": 2.0,
-    "text": "mhjh",
-    "timestamp": "2026-02-14T02:31:24.816759"
-  },
-  {
-    "id": "a9e2f07a-d3ad-437b-b688-78f641f5034a",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m150",
-    "rating": 4.0,
-    "text": "you are abitch",
-    "timestamp": "2026-02-14T02:45:11.019554"
-  },
-  {
-    "id": "daa7b383-25bd-4f67-988b-71b715321694",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m63",
-    "rating": 4.0,
-    "text": "hello",
-    "timestamp": "2026-02-14T02:45:39.009955"
-  },
-  {
-    "id": "8901da17-5e3d-4c96-bb3c-fa57c09ae0df",
-    "user_id": "00f43b7d-e050-4bcc-80c8-96daa3dbb658",
-    "movie_id": "m109",
-    "rating": 4.0,
-    "text": "hello",
-    "timestamp": "2026-02-14T02:46:00.664996"
-  },
-  {
-    "id": "55c74355-ace9-4c13-87d0-764153ba51d4",
-    "user_id": "81768b73-3683-465b-bc2c-074e67117c94",
-    "movie_id": "m1",
-    "rating": 5.0,
-    "text": "Absolutely brilliant masterpiece! The acting was top notch.",
-    "timestamp": "2026-02-21T11:14:43.300684",
+    "id": "996b4091-2a10-4f84-8180-667b027cdfb9",
+    "movie_id": "h1",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 4,
+    "text": "Absolutely stunning movie! Loved the pacing.",
+    "timestamp": "2026-01-29T16:45:08.583836",
     "aspects": {
-      "acting": "positive"
+      "pacing": "positive"
     },
     "overall_sentiment": "positive",
-    "summary": "A visually stunning film with excellent acting.",
+    "summary": "Audience response was highly positive for the pacing.",
     "is_sarcastic": false,
-    "sarcasm_confidence": 0.0,
-    "sarcasm_signals": [],
     "entities": {
       "actors": [],
       "shows": [],
       "episodes": []
-    },
-    "keyword_highlights": [
-      {
-        "token": "absolutely",
-        "influence": 0.0,
-        "type": "neutral"
-      },
-      {
-        "token": "brilliant",
-        "influence": 1.0,
-        "type": "positive"
-      },
-      {
-        "token": "greaterpiece",
-        "influence": 0.0,
-        "type": "neutral"
-      },
-      {
-        "token": "the",
-        "influence": 0.0,
-        "type": "neutral"
-      },
-      {
-        "token": "acting",
-        "influence": 0.0,
-        "type": "aspect"
-      },
-      {
-        "token": "was",
-        "influence": 0.0,
-        "type": "neutral"
-      },
-      {
-        "token": "top",
-        "influence": 1.0,
-        "type": "positive"
-      },
-      {
-        "token": "notch",
-        "influence": 0.0,
-        "type": "neutral"
-      }
-    ],
-    "transformer_used": false
+    }
   },
   {
-    "id": "c04a726b-0aec-4525-a785-2e5e3393dc0d",
-    "user_id": "1a3ac47f-7377-4441-a0ae-62261beaa4b4",
-    "movie_id": "m3",
-    "rating": 5.0,
-    "text": "super movie i love this so much super story and music with acting",
-    "timestamp": "2026-02-21T11:22:38.145083",
+    "id": "9063f0a6-2815-40bc-92ac-3d00ff34d7b9",
+    "movie_id": "h1",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 2,
+    "text": "Waste of time. story is so bad.",
+    "timestamp": "2026-02-08T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The story were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "b1dae436-b171-4d44-9f2f-2359026fc10a",
+    "movie_id": "h1",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 4,
+    "text": "Ekdum jhakaas! Story and pacing are top notch.",
+    "timestamp": "2026-02-07T16:45:08.583836",
     "aspects": {
       "story": "positive",
-      "music": "positive",
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the story and pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5bd7a800-13ec-49ac-8809-2e0edb37f301",
+    "movie_id": "h1",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 5,
+    "text": "Brilliant direction and mind-blowing story.",
+    "timestamp": "2026-02-25T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the story and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "be373408-ff2a-42c6-902e-d7add9fb9a6c",
+    "movie_id": "h1",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Chala super movie. Acting and pacing adirindi.",
+    "timestamp": "2026-02-07T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting and pacing received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5d3612c2-0dff-4195-ab60-0b5cf5fefe56",
+    "movie_id": "h2",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "text": "Superb experience. mast acting by the cast.",
+    "timestamp": "2026-02-23T16:45:08.583836",
+    "aspects": {
       "acting": "positive"
     },
     "overall_sentiment": "positive",
-    "summary": "A heartwarming film with great storytelling, music, and acting.",
+    "summary": "Viewers praised the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "f13986d6-f7cc-4678-812a-c584c7f20e01",
+    "movie_id": "h2",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 3,
+    "text": "Really bad experience. The visuals was very bad.",
+    "timestamp": "2026-02-26T16:45:08.583836",
+    "aspects": {
+      "visuals": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The visuals were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "9f7be0ac-6316-42fb-a1f6-a14e4c1e39ff",
+    "movie_id": "h2",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 4,
+    "text": "Brilliant direction and fantastic story.",
+    "timestamp": "2026-02-16T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The story and direction received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "1528f1a0-70f3-47e8-829e-880a8e453976",
+    "movie_id": "h2",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 4,
+    "text": "Ekdum mast! Story and direction are top notch.",
+    "timestamp": "2026-02-05T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The story and direction received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "b1c61479-c8b6-49d2-ade9-612366b1af4f",
+    "movie_id": "h2",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 4,
+    "text": "The direction was stunning. Must watch for everyone.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "1ee8be57-95b7-4879-a0c2-201d3a35d0aa",
+    "movie_id": "h3",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 4,
+    "text": "Superb experience. zabardast acting by the cast.",
+    "timestamp": "2026-02-12T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "0fcb2a10-a465-48e3-9e8d-684284083345",
+    "movie_id": "h3",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 2,
+    "text": "Chala baagaledu ga undi. No logic in direction.",
+    "timestamp": "2026-02-10T16:45:08.583836",
+    "aspects": {
+      "direction": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "268f6cbc-ee65-4c8c-8ead-6b2704015317",
+    "movie_id": "h3",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "The direction was brilliant. Must watch for everyone.",
+    "timestamp": "2026-02-06T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "9bc137c9-010e-4b03-aa1f-4da6f04f36fe",
+    "movie_id": "h3",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "text": "The music was mind-blowing. Must watch for everyone.",
+    "timestamp": "2026-02-26T16:45:08.583836",
+    "aspects": {
+      "music": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "A middle-of-the-road experience — neither outstanding nor terrible.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "96687cca-72ca-48b0-9a6f-0e6a37514d9f",
+    "movie_id": "h3",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 4,
+    "text": "Chala bhale movie. Acting and story adirindi.",
+    "timestamp": "2026-02-22T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the acting and story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "57d05fa0-f3e7-4171-b2e8-e46be689e6fb",
+    "movie_id": "h4",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 2,
+    "text": "Really boring experience. The music was very boring.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "music": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The music were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "87967eea-6e64-4f64-805b-4d1b72e6f74d",
+    "movie_id": "h4",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "text": "Ekdum zabardast! Story and direction are top notch.",
+    "timestamp": "2026-02-25T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the story and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "381d7f4e-df6f-4fe1-a7e3-c87bc4a77a34",
+    "movie_id": "h4",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 1,
+    "text": "Worst story ever. Boring script.",
+    "timestamp": "2026-01-29T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Viewers were disappointed by the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "4c73a1d6-a403-4ed7-a485-449aae787c9b",
+    "movie_id": "h4",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 3,
+    "text": "Waste of time. direction is so bad.",
+    "timestamp": "2026-01-28T16:45:08.583836",
+    "aspects": {
+      "direction": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The direction were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "6a7747a7-7a66-4278-83bd-5632a6f2f366",
+    "movie_id": "h4",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Chala bagundi movie. Acting and pacing adirindi.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting and pacing received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "13e251d1-47d0-4b72-a9a6-1712f97a2add",
+    "movie_id": "h5",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Masterpiece! Best visuals I have seen in years.",
+    "timestamp": "2026-01-31T16:45:08.583836",
+    "aspects": {
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The visuals received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e3cfa10c-789c-44a8-bdbe-cf160263e2e3",
+    "movie_id": "h5",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "text": "Chala super movie. Acting and direction adirindi.",
+    "timestamp": "2026-02-08T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the acting and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "87c1675d-700e-40f6-9ad1-0c470fe1ec07",
+    "movie_id": "h5",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "text": "Ekdum shandar! Story and acting are top notch.",
+    "timestamp": "2026-01-31T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting and story received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "59610286-6f94-4e89-9399-b5fd06c0be8a",
+    "movie_id": "h5",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "The story was mind-blowing. Must watch for everyone.",
+    "timestamp": "2026-01-30T16:45:08.583836",
+    "aspects": {
+      "story": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "The content elicited a mixed response from the audience.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "dbde623d-5c38-4149-8a87-d5e57ab80cc9",
+    "movie_id": "h5",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Masterpiece! Best direction I have seen in years.",
+    "timestamp": "2026-02-20T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The direction received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e78545c5-8bea-4c2c-a3d3-092f22413e2e",
+    "movie_id": "h6",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 4,
+    "text": "Chala adirindi movie. Acting and visuals adirindi.",
+    "timestamp": "2026-02-17T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the acting and visuals.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "bd7d047f-9033-4446-95da-96840bcb784c",
+    "movie_id": "h6",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 4,
+    "text": "Ekdum shandar! Story and pacing are top notch.",
+    "timestamp": "2026-01-28T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the story and pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "de4f6faf-e999-4b78-b967-6ed5a7f97ff8",
+    "movie_id": "h6",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 3,
+    "text": "Too long and horrible. The direction dragged a lot.",
+    "timestamp": "2026-02-26T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative",
+      "direction": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the pacing and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "32551e2d-3c71-44b8-8cd8-82993f8b4657",
+    "movie_id": "h6",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 4,
+    "text": "Masterpiece! Best direction I have seen in years.",
+    "timestamp": "2026-02-06T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "ca7cfe89-0bc5-4106-a988-cb4fd31679cd",
+    "movie_id": "h6",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 4,
+    "text": "Ekdum zabardast! Story and direction are top notch.",
+    "timestamp": "2026-02-17T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the story and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "408dc793-9e2b-4693-94cd-962ea5f5eca7",
+    "movie_id": "h7",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 2,
+    "text": "Chala waste ga undi. No logic in pacing.",
+    "timestamp": "2026-02-14T16:45:08.583836",
+    "aspects": {
+      "pacing": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "The content elicited a mixed response from the audience.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "3e02c1d0-8e02-4f92-a320-695ab1298c76",
+    "movie_id": "h7",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Superb experience. jhakaas acting by the cast.",
+    "timestamp": "2026-02-14T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "b246f467-3b4b-4335-80f0-a09e4b5347f6",
+    "movie_id": "h7",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 5,
+    "text": "Masterpiece! Best direction I have seen in years.",
+    "timestamp": "2026-02-15T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "51c50cfc-f6d2-41a6-ae8f-04aba7c407b6",
+    "movie_id": "h7",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 1,
+    "text": "Too long and terrible. The music dragged a lot.",
+    "timestamp": "2026-02-13T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative",
+      "music": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the pacing and music left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "73e4e377-1ad2-4406-bd77-a0a52729e931",
+    "movie_id": "h7",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 4,
+    "text": "Superb experience. behtareen acting by the cast.",
+    "timestamp": "2026-02-06T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "75008576-34c6-401b-ad1a-7e7fff8807d3",
+    "movie_id": "h8",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 3,
+    "text": "Worst story ever. Boring script.",
+    "timestamp": "2026-02-14T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the story left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "ccf003c1-d48f-4d68-8d9c-045749a9854e",
+    "movie_id": "h8",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 5,
+    "text": "Chala bhale movie. Acting and acting adirindi.",
+    "timestamp": "2026-02-01T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "12f7cf4c-a55f-49c4-a9c4-6e50bdcb841d",
+    "movie_id": "h8",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 5,
+    "text": "Chala bagundi movie. Acting and music adirindi.",
+    "timestamp": "2026-02-07T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "music": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting and music received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "7e9a7432-02d0-485c-8164-47b6d8bdb649",
+    "movie_id": "h8",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 4,
+    "text": "Absolutely brilliant movie! Loved the visuals.",
+    "timestamp": "2026-02-17T16:45:08.583836",
+    "aspects": {
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the visuals.",
+    "is_sarcastic": true,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "4cc9423e-241a-4f87-abbf-2d0a0e258988",
+    "movie_id": "h8",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 4,
+    "text": "The acting was mind-blowing. Must watch for everyone.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "acting": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "A middle-of-the-road experience — neither outstanding nor terrible.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "901499e8-f674-42ac-83ea-e5446304c0d6",
+    "movie_id": "h9",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 4,
+    "text": "Ekdum behtareen! Story and story are top notch.",
+    "timestamp": "2026-02-25T16:45:08.583836",
+    "aspects": {
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "16737695-d333-4651-8ded-6412eb6d759c",
+    "movie_id": "h9",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Masterpiece! Best acting I have seen in years.",
+    "timestamp": "2026-02-18T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "b9fb06c9-854e-4074-8abe-f335c7fca93f",
+    "movie_id": "h9",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 2,
+    "text": "Really horrible experience. The pacing was very horrible.",
+    "timestamp": "2026-02-23T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "aa59b82e-15df-4f7e-94ca-aa93d130129b",
+    "movie_id": "h9",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 4,
+    "text": "Absolutely brilliant movie! Loved the visuals.",
+    "timestamp": "2026-02-03T16:45:08.583836",
+    "aspects": {
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the visuals.",
+    "is_sarcastic": true,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e0f7d090-4a8a-4be1-b2d6-a396743c86a2",
+    "movie_id": "h9",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 5,
+    "text": "Superb experience. jhakaas acting by the cast.",
+    "timestamp": "2026-02-17T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "731ea137-2454-462f-9c46-4894c71c5564",
+    "movie_id": "h10",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 5,
+    "text": "Brilliant direction and brilliant visuals.",
+    "timestamp": "2026-02-10T16:45:08.583836",
+    "aspects": {
+      "direction": "positive",
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the direction and visuals.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "8c96625e-7613-44bb-bd0e-ede573b0098f",
+    "movie_id": "h10",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 5,
+    "text": "Absolutely mind-blowing movie! Loved the direction.",
+    "timestamp": "2026-02-06T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "39c9936e-15c8-4942-8937-3832921efabd",
+    "movie_id": "h10",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 5,
+    "text": "Superb experience. behtareen acting by the cast.",
+    "timestamp": "2026-02-04T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "1cebfc92-e11f-461c-aab0-1f540bcd0016",
+    "movie_id": "h10",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "text": "Masterpiece! Best direction I have seen in years.",
+    "timestamp": "2026-02-04T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "59421910-1c0d-49af-84e6-dc5d18a78f8a",
+    "movie_id": "h10",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 5,
+    "text": "Masterpiece! Best music I have seen in years.",
+    "timestamp": "2026-02-06T16:45:08.583836",
+    "aspects": {
+      "music": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The music received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "63c08948-0b16-41a2-8664-7aaed69dd82a",
+    "movie_id": "t1",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Brilliant direction and amazing music.",
+    "timestamp": "2026-02-01T16:45:08.583836",
+    "aspects": {
+      "music": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the music and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "8f851f86-b5fc-4cf0-927a-8f4d61f06978",
+    "movie_id": "t1",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "The acting was stunning. Must watch for everyone.",
+    "timestamp": "2026-02-01T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "60cd2b0f-cc22-451c-9a44-52b336b17319",
+    "movie_id": "t1",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "text": "Masterpiece! Best acting I have seen in years.",
+    "timestamp": "2026-02-11T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "a69b6ff6-20bf-4992-b979-27027e11fdf5",
+    "movie_id": "t1",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 2,
+    "text": "Worst story ever. Boring script.",
+    "timestamp": "2026-02-09T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the story left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "8e73eae9-31b4-48b4-874f-9a93b8586ac9",
+    "movie_id": "t1",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "text": "Masterpiece! Best direction I have seen in years.",
+    "timestamp": "2026-02-13T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The direction received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "8b20b581-fb75-4179-a29d-7ed52384950b",
+    "movie_id": "t2",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 2,
+    "text": "Chala chetha ga undi. No logic in direction.",
+    "timestamp": "2026-02-21T16:45:08.583836",
+    "aspects": {
+      "direction": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "Viewers had varied opinions, suggesting an inconsistent execution.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5c39369a-9cd7-417e-aa60-f0524b74f3f0",
+    "movie_id": "t2",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 2,
+    "text": "Really boring experience. The acting was very boring.",
+    "timestamp": "2026-02-24T16:45:08.583836",
+    "aspects": {
+      "acting": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the acting left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "ee6c279b-ef25-4369-92aa-37df855988e5",
+    "movie_id": "t2",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 5,
+    "text": "The pacing was mind-blowing. Must watch for everyone.",
+    "timestamp": "2026-02-08T16:45:08.583836",
+    "aspects": {
+      "pacing": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "Viewers had varied opinions, suggesting an inconsistent execution.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "b9e15f4a-7d54-4469-886a-22ce292520d7",
+    "movie_id": "t2",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 3,
+    "text": "Disappointing. Expected more from the pacing.",
+    "timestamp": "2026-02-25T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The pacing were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "8152372d-2c17-4601-b61a-bea090bf1a26",
+    "movie_id": "t2",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 4,
+    "text": "Brilliant direction and mind-blowing music.",
+    "timestamp": "2026-01-31T16:45:08.583836",
+    "aspects": {
+      "music": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the music and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "828fb165-44e7-40b3-bb0d-eeb5785aedaf",
+    "movie_id": "t3",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 4,
+    "text": "Masterpiece! Best music I have seen in years.",
+    "timestamp": "2026-01-29T16:45:08.583836",
+    "aspects": {
+      "music": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the music.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "1e224d82-4cc7-4518-bb3e-eb071e7989e9",
+    "movie_id": "t3",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 4,
+    "text": "The direction was mind-blowing. Must watch for everyone.",
+    "timestamp": "2026-02-08T16:45:08.583836",
+    "aspects": {
+      "direction": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "Viewers had varied opinions, suggesting an inconsistent execution.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "9e80eb90-b8aa-4326-a1c4-b031a56b1ee3",
+    "movie_id": "t3",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "text": "Ekdum zabardast! Story and direction are top notch.",
+    "timestamp": "2026-02-03T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The story and direction received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "cbd2edfd-27e1-4840-aaf7-3c1bbe1f779b",
+    "movie_id": "t3",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 4,
+    "text": "Absolutely fantastic movie! Loved the acting.",
+    "timestamp": "2026-02-24T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5a23926f-f31f-425b-938d-c288794b7394",
+    "movie_id": "t3",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 1,
+    "text": "Disappointing. Expected more from the acting.",
+    "timestamp": "2026-02-07T16:45:08.583836",
+    "aspects": {
+      "acting": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "53b586be-5d54-4b62-bf15-77f5579f3e2d",
+    "movie_id": "t4",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 3,
+    "text": "Too long and bad. The visuals dragged a lot.",
+    "timestamp": "2026-02-22T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative",
+      "visuals": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The pacing and visuals were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "530e87a5-ca69-4b7f-8ad1-3ccdc5c1ca65",
+    "movie_id": "t4",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 5,
+    "text": "Absolutely fantastic movie! Loved the story.",
+    "timestamp": "2026-02-06T16:45:08.583836",
+    "aspects": {
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "51bd5882-66ce-42fd-8809-211ff319ea19",
+    "movie_id": "t4",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 3,
+    "text": "Really awful experience. The pacing was very awful.",
+    "timestamp": "2026-02-13T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the pacing left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "7886e9f5-e809-4005-98a6-0d5a2080411b",
+    "movie_id": "t4",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 1,
+    "text": "Worst direction ever. Boring script.",
+    "timestamp": "2026-02-13T16:45:08.583836",
+    "aspects": {
+      "story": "negative",
+      "direction": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the story and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "559a139b-40ff-4142-a4b5-918a9d2e6a0a",
+    "movie_id": "t4",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 4,
+    "text": "Ekdum shandar! Story and music are top notch.",
+    "timestamp": "2026-01-29T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "music": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the story and music.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "4dffbfb4-5a98-4050-92df-632e8bfbc707",
+    "movie_id": "t5",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "text": "Superb experience. zabardast acting by the cast.",
+    "timestamp": "2026-02-14T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e052b48a-1a5b-42d5-a90f-c52d6cfdf060",
+    "movie_id": "t5",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Absolutely mind-blowing movie! Loved the direction.",
+    "timestamp": "2026-02-06T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The direction received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "c0832373-3ffe-4ffb-b218-b2a31922ac0b",
+    "movie_id": "t5",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 5,
+    "text": "The visuals was amazing. Must watch for everyone.",
+    "timestamp": "2026-02-19T16:45:08.583836",
+    "aspects": {
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the visuals.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "ace31f83-2bd9-44ab-9a68-1dd448447485",
+    "movie_id": "t5",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 3,
+    "text": "Bahut bekaar movie. Pacing and direction bekaar hai.",
+    "timestamp": "2026-02-07T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative",
+      "direction": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The pacing and direction were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "10f4bc55-d4a5-43cf-b059-a53b4db58474",
+    "movie_id": "t5",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "text": "Ekdum behtareen! Story and direction are top notch.",
+    "timestamp": "2026-02-05T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the story and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "0dbcc874-0376-45de-8b19-bfad7c3886ec",
+    "movie_id": "t6",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 2,
+    "text": "Chala waste ga undi. No logic in direction.",
+    "timestamp": "2026-02-02T16:45:08.583836",
+    "aspects": {
+      "direction": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "A middle-of-the-road experience — neither outstanding nor terrible.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "b247b52c-8a4d-461f-81f6-0b5a6350313a",
+    "movie_id": "t6",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 1,
+    "text": "Disappointing. Expected more from the story.",
+    "timestamp": "2026-02-10T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "499b2eee-1f19-46ee-9d6c-e5802a925f00",
+    "movie_id": "t6",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 2,
+    "text": "Waste of time. direction is so terrible.",
+    "timestamp": "2026-01-30T16:45:08.583836",
+    "aspects": {
+      "direction": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The direction were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "33a4e78c-9b81-45d1-99f0-3810b699a8ca",
+    "movie_id": "t6",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 3,
+    "text": "Bahut ganda movie. Pacing and acting bekaar hai.",
+    "timestamp": "2026-02-26T16:45:08.583836",
+    "aspects": {
+      "acting": "negative",
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the acting and pacing left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5c0c3b29-dfb6-4d19-8e12-e07a9371beb0",
+    "movie_id": "t6",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 1,
+    "text": "Worst pacing ever. Boring script.",
+    "timestamp": "2026-02-18T16:45:08.583836",
+    "aspects": {
+      "story": "negative",
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the story and pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "d09c8b9d-df42-48c3-bc22-bd1d94c84153",
+    "movie_id": "t7",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Absolutely brilliant movie! Loved the pacing.",
+    "timestamp": "2026-02-22T16:45:08.583836",
+    "aspects": {
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the pacing.",
+    "is_sarcastic": true,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e26925a2-c7c1-4f56-b672-c6f58d2cc119",
+    "movie_id": "t7",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Ekdum jhakaas! Story and pacing are top notch.",
+    "timestamp": "2026-02-20T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the story and pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5a6dcaf9-6264-421a-bd94-587a0b903f85",
+    "movie_id": "t7",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Chala adirindi movie. Acting and music adirindi.",
+    "timestamp": "2026-02-26T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "music": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the acting and music.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "7fabc986-1945-4a78-80b2-f249e7077614",
+    "movie_id": "t7",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 4,
+    "text": "Masterpiece! Best acting I have seen in years.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "328ba5d0-7f35-463c-a939-f7cb68083bed",
+    "movie_id": "t7",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "text": "The pacing was brilliant. Must watch for everyone.",
+    "timestamp": "2026-02-08T16:45:08.583836",
+    "aspects": {
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e6286abf-b7ac-4d6b-ab81-3f8fb1919322",
+    "movie_id": "t8",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 5,
+    "text": "Ekdum jhakaas! Story and acting are top notch.",
+    "timestamp": "2026-02-22T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the acting and story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "948d82af-464a-4584-9290-d9b21e1ba99c",
+    "movie_id": "t8",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 5,
+    "text": "Brilliant direction and brilliant pacing.",
+    "timestamp": "2026-02-02T16:45:08.583836",
+    "aspects": {
+      "pacing": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the pacing and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "677a4fa0-17a1-448b-b665-3ca238e230c6",
+    "movie_id": "t8",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Masterpiece! Best story I have seen in years.",
+    "timestamp": "2026-02-19T16:45:08.583836",
+    "aspects": {
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "58f2ac09-5d89-4f94-98d9-95119cbf02dd",
+    "movie_id": "t8",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "text": "Chala bagundi movie. Acting and acting adirindi.",
+    "timestamp": "2026-02-22T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "c72ff1bf-b077-47c0-8ae2-9e2f39951285",
+    "movie_id": "t8",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 3,
+    "text": "Really bad experience. The music was very bad.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "music": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the music.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "98f00b67-dadf-4967-bc06-4921d42ac90c",
+    "movie_id": "t9",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 2,
+    "text": "Waste of time. pacing is so boring.",
+    "timestamp": "2026-02-03T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "d3404726-585c-4f8c-9f75-cee24842a28f",
+    "movie_id": "t9",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 2,
+    "text": "Too long and bad. The music dragged a lot.",
+    "timestamp": "2026-02-15T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative",
+      "music": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the pacing and music.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "8d08ede5-70bc-4828-97c9-3fa2243f27f4",
+    "movie_id": "t9",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Ekdum jhakaas! Story and acting are top notch.",
+    "timestamp": "2026-02-07T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting and story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "19999388-6542-47c0-8a6f-1a4d708a3a6c",
+    "movie_id": "t9",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 2,
+    "text": "Worst direction ever. Boring script.",
+    "timestamp": "2026-02-19T16:45:08.583836",
+    "aspects": {
+      "story": "negative",
+      "direction": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the story and direction left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "2e66a27c-eca0-4105-8909-5e8dd429e8ce",
+    "movie_id": "t9",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "text": "Masterpiece! Best story I have seen in years.",
+    "timestamp": "2026-02-04T16:45:08.583836",
+    "aspects": {
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "1e9139da-906f-47df-a6c4-52b91f764f62",
+    "movie_id": "t10",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 4,
+    "text": "Superb experience. zabardast acting by the cast.",
+    "timestamp": "2026-02-02T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "0e7d313c-d435-4c5d-85e8-de170bc19c94",
+    "movie_id": "t10",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 2,
+    "text": "Disappointing. Expected more from the acting.",
+    "timestamp": "2026-02-17T16:45:08.583836",
+    "aspects": {
+      "acting": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the acting left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "f2f3b0f3-3441-4e0d-ab1a-e46c40af8c05",
+    "movie_id": "t10",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 4,
+    "text": "Brilliant direction and fantastic music.",
+    "timestamp": "2026-02-08T16:45:08.583836",
+    "aspects": {
+      "music": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the music and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "749d582b-a272-4b49-a660-5dcaf8a9dcd7",
+    "movie_id": "t10",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 2,
+    "text": "Waste of time. pacing is so bad.",
+    "timestamp": "2026-02-18T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The pacing were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "cf7caf12-fa8e-48c0-b405-ab17b246777d",
+    "movie_id": "t10",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Ekdum behtareen! Story and story are top notch.",
+    "timestamp": "2026-02-15T16:45:08.583836",
+    "aspects": {
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "10d9f3a0-9fbe-4950-b266-f149c31123c0",
+    "movie_id": "ta1",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 3,
+    "text": "Waste of time. pacing is so awful.",
+    "timestamp": "2026-02-01T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The pacing were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "a7c849dd-8a4d-463c-900b-5b75e7341100",
+    "movie_id": "ta1",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 3,
+    "text": "Worst pacing ever. Boring script.",
+    "timestamp": "2026-02-08T16:45:08.583836",
+    "aspects": {
+      "story": "negative",
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the story and pacing left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "32fc159d-4342-4a06-8d43-a24b7dfe7526",
+    "movie_id": "ta1",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 1,
+    "text": "Bahut ganda movie. Pacing and direction bekaar hai.",
+    "timestamp": "2026-02-26T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative",
+      "direction": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Viewers were disappointed by the pacing and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "d9a64d00-461d-41c0-9ef0-085a11fdfb37",
+    "movie_id": "ta1",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 2,
+    "text": "Disappointing. Expected more from the pacing.",
+    "timestamp": "2026-02-06T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The pacing were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "f68fa184-3870-412c-8ad0-021ca8d5841c",
+    "movie_id": "ta1",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 3,
+    "text": "Disappointing. Expected more from the story.",
+    "timestamp": "2026-01-30T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "679128bb-ca0a-4e23-b1c2-75bc1fbb6eab",
+    "movie_id": "ta2",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 4,
+    "text": "The pacing was mind-blowing. Must watch for everyone.",
+    "timestamp": "2026-02-26T16:45:08.583836",
+    "aspects": {
+      "pacing": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "Viewers had varied opinions, suggesting an inconsistent execution.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "4305bc66-f808-432e-a885-3c7be781d305",
+    "movie_id": "ta2",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 5,
+    "text": "The music was mind-blowing. Must watch for everyone.",
+    "timestamp": "2026-02-03T16:45:08.583836",
+    "aspects": {
+      "music": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "The content elicited a mixed response from the audience.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "ea42ae07-c689-4fe8-9187-bc45deaf9fb3",
+    "movie_id": "ta2",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 5,
+    "text": "Brilliant direction and stunning music.",
+    "timestamp": "2026-02-07T16:45:08.583836",
+    "aspects": {
+      "music": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The music and direction received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "8bbdd4ad-64dc-499e-98da-4c9997087840",
+    "movie_id": "ta2",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 1,
+    "text": "Really horrible experience. The music was very horrible.",
+    "timestamp": "2026-02-01T16:45:08.583836",
+    "aspects": {
+      "music": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Viewers were disappointed by the music.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "b48396ee-2eda-4428-9004-bf396a63288c",
+    "movie_id": "ta2",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 5,
+    "text": "Absolutely fantastic movie! Loved the direction.",
+    "timestamp": "2026-02-16T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "f0ddf392-776a-4cb2-ae5a-d7b27e2b4628",
+    "movie_id": "ta3",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 5,
+    "text": "Brilliant direction and brilliant direction.",
+    "timestamp": "2026-02-14T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "1eb6174c-0307-4357-807e-4801d7c91ad7",
+    "movie_id": "ta3",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 1,
+    "text": "Chala worst ga undi. No logic in visuals.",
+    "timestamp": "2026-01-30T16:45:08.583836",
+    "aspects": {
+      "visuals": "positive"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Standout elements include the visuals.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "3435d467-30eb-44c7-a51a-b40e2851ca4a",
+    "movie_id": "ta3",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "text": "Brilliant direction and amazing music.",
+    "timestamp": "2026-02-26T16:45:08.583836",
+    "aspects": {
+      "music": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the music and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "046a6450-3e31-4bab-a49b-5b44586f5a0f",
+    "movie_id": "ta3",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 4,
+    "text": "Masterpiece! Best acting I have seen in years.",
+    "timestamp": "2026-02-12T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "ac299a67-729b-474a-8084-b03adc2ff367",
+    "movie_id": "ta3",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 1,
+    "text": "Really bad experience. The music was very bad.",
+    "timestamp": "2026-02-23T16:45:08.583836",
+    "aspects": {
+      "music": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Viewers were disappointed by the music.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "25bb987f-b9ef-4390-8a7c-074c0eb66f2b",
+    "movie_id": "ta4",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 2,
+    "text": "Chala waste ga undi. No logic in pacing.",
+    "timestamp": "2026-02-25T16:45:08.583836",
+    "aspects": {
+      "pacing": "neutral"
+    },
+    "overall_sentiment": "neutral",
+    "summary": "The content elicited a mixed response from the audience.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "ec5491c4-bc67-4174-bcf3-a132c14757d6",
+    "movie_id": "ta4",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 5,
+    "text": "Superb experience. zabardast acting by the cast.",
+    "timestamp": "2026-02-09T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e221603b-b3a2-4dfd-851b-7f4379af1d89",
+    "movie_id": "ta4",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "text": "The visuals was fantastic. Must watch for everyone.",
+    "timestamp": "2026-02-04T16:45:08.583836",
+    "aspects": {
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the visuals.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5a4d080a-ca87-4e9c-94ff-8077b7367557",
+    "movie_id": "ta4",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 3,
+    "text": "Disappointing. Expected more from the story.",
+    "timestamp": "2026-02-06T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Viewers were disappointed by the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "903baa5f-7a41-4c0f-ace9-4d01ccc88be8",
+    "movie_id": "ta4",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 4,
+    "text": "Ekdum zabardast! Story and acting are top notch.",
+    "timestamp": "2026-02-01T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the acting and story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "c44f63e9-a2cd-4575-a37a-fd05a598c79b",
+    "movie_id": "ta5",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 3,
+    "text": "Too long and boring. The acting dragged a lot.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "acting": "negative",
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Viewers were disappointed by the acting and pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "d3646966-438a-4296-9d25-3be98a1b2ca8",
+    "movie_id": "ta5",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 5,
+    "text": "Ekdum behtareen! Story and story are top notch.",
+    "timestamp": "2026-02-15T16:45:08.583836",
+    "aspects": {
+      "story": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "346e75e2-7f41-4edf-bf85-1f0b8b323de9",
+    "movie_id": "ta5",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 1,
+    "text": "Chala baagaledu ga undi. No logic in story.",
+    "timestamp": "2026-02-25T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the story left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e0973e31-5df6-4202-a3c8-b45a34b91dec",
+    "movie_id": "ta5",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Superb experience. zabardast acting by the cast.",
+    "timestamp": "2026-02-03T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "4930203e-4289-428f-87db-a47be9813931",
+    "movie_id": "ta5",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 2,
+    "text": "Really horrible experience. The story was very horrible.",
+    "timestamp": "2026-02-24T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5c3bcd91-fc31-4e21-811b-20c5c9772998",
+    "movie_id": "k1",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "text": "Absolutely amazing movie! Loved the pacing.",
+    "timestamp": "2026-02-14T16:45:08.583836",
+    "aspects": {
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "15679ef5-ab26-411c-9221-3eb9097d195d",
+    "movie_id": "k1",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 2,
+    "text": "Too long and horrible. The visuals dragged a lot.",
+    "timestamp": "2026-01-30T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative",
+      "visuals": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The pacing and visuals were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "febec64f-9e74-4dac-9afc-f20d8ddcac55",
+    "movie_id": "k1",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 2,
+    "text": "Really terrible experience. The visuals was very terrible.",
+    "timestamp": "2026-02-21T16:45:08.583836",
+    "aspects": {
+      "visuals": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The visuals were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "82f8b901-3df7-43db-b918-c99e1ed69a37",
+    "movie_id": "k1",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 2,
+    "text": "Disappointing. Expected more from the story.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the story.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "aaf56751-e82f-4d0a-94b6-f86cd47c2a8b",
+    "movie_id": "k1",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 5,
+    "text": "Superb experience. mast acting by the cast.",
+    "timestamp": "2026-02-19T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e10ea0e5-86ec-4842-93d7-f5acd7b7c56b",
+    "movie_id": "k2",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Brilliant direction and mind-blowing direction.",
+    "timestamp": "2026-02-24T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The direction received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "bfe09a6a-ad73-47c6-acf8-87ffa74a355e",
+    "movie_id": "k2",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 2,
+    "text": "Bahut bekaar movie. Pacing and story bekaar hai.",
+    "timestamp": "2026-02-24T16:45:08.583836",
+    "aspects": {
+      "story": "negative",
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the story and pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "f89af524-d489-477e-817d-494f6d6b4955",
+    "movie_id": "k2",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 5,
+    "text": "Brilliant direction and stunning pacing.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "pacing": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the pacing and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "02b2f52e-7ee6-402c-b665-4ff81d8e2f6d",
+    "movie_id": "k2",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Superb experience. mast acting by the cast.",
+    "timestamp": "2026-02-13T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "087b89ee-cc85-4cdd-a95c-f7405e797387",
+    "movie_id": "k2",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 5,
+    "text": "Ekdum zabardast! Story and direction are top notch.",
+    "timestamp": "2026-02-11T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The story and direction received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "0f72769c-fca0-4d9f-96db-6e81144a8c47",
+    "movie_id": "k3",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 1,
+    "text": "Really awful experience. The story was very awful.",
+    "timestamp": "2026-02-23T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the story left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "89315dd6-1fcb-4703-9050-8410f420c987",
+    "movie_id": "k3",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Masterpiece! Best pacing I have seen in years.",
+    "timestamp": "2026-02-09T16:45:08.583836",
+    "aspects": {
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "2b205c0c-1ad7-4ef2-b73d-99c36b87cb5c",
+    "movie_id": "k3",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 3,
+    "text": "Really terrible experience. The pacing was very terrible.",
+    "timestamp": "2026-02-17T16:45:08.583836",
+    "aspects": {
+      "pacing": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "Criticism was directed at the pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "4633671f-ce9a-4e80-a1e0-9b7225669231",
+    "movie_id": "k3",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 4,
+    "text": "Masterpiece! Best acting I have seen in years.",
+    "timestamp": "2026-01-27T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "42885ed5-b4f2-4eab-8247-9e8245d29752",
+    "movie_id": "k3",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 4,
+    "text": "The pacing was amazing. Must watch for everyone.",
+    "timestamp": "2026-02-23T16:45:08.583836",
+    "aspects": {
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "b16c50c1-d71f-41a6-b928-0478dc6c9ec7",
+    "movie_id": "k4",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 4,
+    "text": "The direction was amazing. Must watch for everyone.",
+    "timestamp": "2026-02-12T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "8c0c1caa-cf42-49be-92fb-18cff3f71a09",
+    "movie_id": "k4",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "text": "Masterpiece! Best music I have seen in years.",
+    "timestamp": "2026-02-17T16:45:08.583836",
+    "aspects": {
+      "music": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the music.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "35f73ff4-e6a8-4e81-b463-b50b828bb11f",
+    "movie_id": "k4",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Brilliant direction and stunning direction.",
+    "timestamp": "2026-02-04T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "666b62af-cd99-4363-9f9d-6aa1b2f71138",
+    "movie_id": "k4",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "The acting was amazing. Must watch for everyone.",
+    "timestamp": "2026-02-01T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "664e6013-ed98-4301-8b80-6444bd5c5233",
+    "movie_id": "k4",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Ekdum shandar! Story and pacing are top notch.",
+    "timestamp": "2026-02-17T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the story and pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "50ccf98b-1f66-476a-8473-b37013125060",
+    "movie_id": "m11",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 4,
+    "text": "Absolutely amazing movie! Loved the direction.",
+    "timestamp": "2026-02-12T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5ecad28e-56af-416f-ac5f-46c9d1ddeb61",
+    "movie_id": "m11",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 5,
+    "text": "The direction was stunning. Must watch for everyone.",
+    "timestamp": "2026-02-16T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "e42fb42d-e20c-4cab-b877-415250c01909",
+    "movie_id": "m11",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Masterpiece! Best direction I have seen in years.",
+    "timestamp": "2026-02-13T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "a7c5a515-3080-467b-a29c-588acff7d442",
+    "movie_id": "m11",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 4,
+    "text": "Brilliant direction and fantastic acting.",
+    "timestamp": "2026-02-17T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "6d1c85dc-e08e-4e0b-aac1-cb512a3dfc23",
+    "movie_id": "m11",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 3,
+    "text": "Worst music ever. Boring script.",
+    "timestamp": "2026-02-24T16:45:08.583836",
+    "aspects": {
+      "story": "negative",
+      "music": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "The story and music were seen as weak links.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "586369c1-c31f-485c-94e4-535eb6a4667f",
+    "movie_id": "m12",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Ekdum mast! Story and visuals are top notch.",
+    "timestamp": "2026-02-04T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the story and visuals.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "48a7b387-0ec8-4d84-86ae-89e6fabc7466",
+    "movie_id": "m12",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "The acting was fantastic. Must watch for everyone.",
+    "timestamp": "2026-02-08T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The acting received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "d81b730c-f019-41bf-a6f8-f528f639cf5d",
+    "movie_id": "m12",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 4,
+    "text": "Ekdum mast! Story and pacing are top notch.",
+    "timestamp": "2026-02-02T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the story and pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "a05df381-ad23-46b5-a07d-64454b97f603",
+    "movie_id": "m12",
+    "user_id": "u4",
+    "user_name": "Vikram Singh",
+    "rating": 5,
+    "text": "Brilliant direction and fantastic music.",
+    "timestamp": "2026-02-19T16:45:08.583836",
+    "aspects": {
+      "music": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the music and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "3077869b-95ab-4866-a91f-733ca246d94e",
+    "movie_id": "m12",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Masterpiece! Best pacing I have seen in years.",
+    "timestamp": "2026-02-02T16:45:08.583836",
+    "aspects": {
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "4ef736c8-9152-4f11-81fe-760ca3339f78",
+    "movie_id": "m13",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 4,
+    "text": "Masterpiece! Best visuals I have seen in years.",
+    "timestamp": "2026-02-11T16:45:08.583836",
+    "aspects": {
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "The visuals received strong appreciation.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "be137123-750f-47e4-93d6-30378100a3c4",
+    "movie_id": "m13",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 3,
+    "text": "Worst story ever. Boring script.",
+    "timestamp": "2026-02-12T16:45:08.583836",
+    "aspects": {
+      "story": "negative"
+    },
+    "overall_sentiment": "negative",
+    "summary": "However, the story left much to be desired.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "ea63b0cc-d0be-4a0f-9849-d34a3b6fea0f",
+    "movie_id": "m13",
+    "user_id": "u1",
+    "user_name": "Rahul Sharma",
+    "rating": 5,
+    "text": "Superb experience. zabardast acting by the cast.",
+    "timestamp": "2026-02-07T16:45:08.583836",
+    "aspects": {
+      "acting": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the acting.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "6144080b-ce30-4a5c-95b1-fcb57fec96ae",
+    "movie_id": "m13",
+    "user_id": "u8",
+    "user_name": "Arjun Das",
+    "rating": 4,
+    "text": "Masterpiece! Best music I have seen in years.",
+    "timestamp": "2026-01-29T16:45:08.583836",
+    "aspects": {
+      "music": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the music.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "0b696797-7ba1-4939-b89c-7e772a1a8944",
+    "movie_id": "m13",
+    "user_id": "u5",
+    "user_name": "Priya Patel",
+    "rating": 4,
+    "text": "Chala adirindi movie. Acting and visuals adirindi.",
+    "timestamp": "2026-02-24T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting and visuals.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "81a3deb2-2447-4400-aafa-9d458df9dc23",
+    "movie_id": "m14",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 5,
+    "text": "Masterpiece! Best pacing I have seen in years.",
+    "timestamp": "2026-02-04T16:45:08.583836",
+    "aspects": {
+      "pacing": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Viewers praised the pacing.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "5d6cb978-863a-434f-9114-5afc9f4950cf",
+    "movie_id": "m14",
+    "user_id": "u7",
+    "user_name": "Deepa Nair",
+    "rating": 4,
+    "text": "Brilliant direction and stunning acting.",
+    "timestamp": "2026-02-20T16:45:08.583836",
+    "aspects": {
+      "acting": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the acting and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "4684a844-1c70-46d7-873e-1acd12904c4d",
+    "movie_id": "m14",
+    "user_id": "u3",
+    "user_name": "Ananya Reddy",
+    "rating": 5,
+    "text": "Ekdum behtareen! Story and visuals are top notch.",
+    "timestamp": "2026-02-10T16:45:08.583836",
+    "aspects": {
+      "story": "positive",
+      "visuals": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Standout elements include the story and visuals.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "2d5a18df-8f41-4ec0-9da6-cc71b2e888d8",
+    "movie_id": "m14",
+    "user_id": "u2",
+    "user_name": "Sita Lakshmi",
+    "rating": 5,
+    "text": "Brilliant direction and brilliant music.",
+    "timestamp": "2026-02-03T16:45:08.583836",
+    "aspects": {
+      "music": "positive",
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the music and direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "a9412caa-3745-42c9-8475-c7e135a9836f",
+    "movie_id": "m14",
+    "user_id": "u6",
+    "user_name": "Mohammed Ali",
+    "rating": 4,
+    "text": "Absolutely stunning movie! Loved the direction.",
+    "timestamp": "2026-02-13T16:45:08.583836",
+    "aspects": {
+      "direction": "positive"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Audience response was highly positive for the direction.",
+    "is_sarcastic": false,
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    }
+  },
+  {
+    "id": "a13671ef-9068-47b4-a011-5d285cb1e43e",
+    "user_id": "cb749319-c91e-4e25-b97f-9e3f573fdaaf",
+    "movie_id": "m3",
+    "rating": 5.0,
+    "text": "nice movie",
+    "timestamp": "2026-02-28T14:03:38.634120",
+    "aspects": {
+      "movie": "positive|neutral"
+    },
+    "overall_sentiment": "positive",
+    "summary": "Short and enjoyable film.",
     "is_sarcastic": false,
     "sarcasm_confidence": 0.0,
     "sarcasm_signals": [],
@@ -183,7 +3376,7 @@
     },
     "keyword_highlights": [
       {
-        "token": "super",
+        "token": "nice",
         "influence": 1.0,
         "type": "positive"
       },
@@ -191,61 +3384,44 @@
         "token": "movie",
         "influence": 0.0,
         "type": "neutral"
-      },
+      }
+    ],
+    "transformer_used": false
+  },
+  {
+    "id": "fb49a0d3-279a-40a0-a819-8ac8f8b66987",
+    "user_id": "cb749319-c91e-4e25-b97f-9e3f573fdaaf",
+    "movie_id": "m1",
+    "rating": 5.0,
+    "text": "nice movie",
+    "timestamp": "2026-03-01T04:05:44.068530",
+    "aspects": {
+      "story": "neutral",
+      "pacing": "neutral",
+      "music": "neutral",
+      "direction": "neutral",
+      "visuals": "neutral"
+    },
+    "overall_sentiment": "positive",
+    "summary": "A pleasant viewing experience.",
+    "is_sarcastic": false,
+    "sarcasm_confidence": 0.0,
+    "sarcasm_signals": [],
+    "entities": {
+      "actors": [],
+      "shows": [],
+      "episodes": []
+    },
+    "keyword_highlights": [
       {
-        "token": "i",
-        "influence": 0.0,
-        "type": "neutral"
-      },
-      {
-        "token": "love",
+        "token": "nice",
         "influence": 1.0,
         "type": "positive"
       },
       {
-        "token": "this",
+        "token": "movie",
         "influence": 0.0,
         "type": "neutral"
-      },
-      {
-        "token": "so",
-        "influence": 0.0,
-        "type": "neutral"
-      },
-      {
-        "token": "much",
-        "influence": 0.0,
-        "type": "neutral"
-      },
-      {
-        "token": "super",
-        "influence": 1.0,
-        "type": "positive"
-      },
-      {
-        "token": "story",
-        "influence": 0.0,
-        "type": "aspect"
-      },
-      {
-        "token": "and",
-        "influence": 0.0,
-        "type": "neutral"
-      },
-      {
-        "token": "music",
-        "influence": 0.0,
-        "type": "aspect"
-      },
-      {
-        "token": "with",
-        "influence": 0.0,
-        "type": "neutral"
-      },
-      {
-        "token": "acting",
-        "influence": 0.0,
-        "type": "aspect"
       }
     ],
     "transformer_used": false

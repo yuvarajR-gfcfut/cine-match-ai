@@ -25,7 +25,7 @@ load_dotenv()
 try:
     from backend.storage import storage
     from backend.auth import hash_password, check_password, create_token, decode_token
-    from backend.recommender import get_recommendations
+    from backend.recommender import get_recommendations, get_related_movies
     from backend.sentiment import (
         analyze_review,
         aggregate_aspect_scores,
@@ -36,7 +36,7 @@ except ModuleNotFoundError:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from storage import storage
     from auth import hash_password, check_password, create_token, decode_token
-    from recommender import get_recommendations
+    from recommender import get_recommendations, get_related_movies
     from sentiment import (
         analyze_review,
         aggregate_aspect_scores,
@@ -136,7 +136,7 @@ def index():
 @app.post("/api/auth/register", tags=["Auth"], status_code=201)
 def register(body: RegisterBody):
     users = storage.read_json("users.json")
-    if any(u["email"] == body.email for u in users):
+    if any(u.get("email") == body.email for u in users):
         raise HTTPException(status_code=409, detail="Email already registered")
 
     user_id  = str(uuid.uuid4())
@@ -157,8 +157,8 @@ def register(body: RegisterBody):
 @app.post("/api/auth/login", tags=["Auth"])
 def login(body: LoginBody):
     users = storage.read_json("users.json")
-    user  = next((u for u in users if u["email"] == body.email), None)
-    if not user or not check_password(body.password, user["password"]):
+    user  = next((u for u in users if u.get("email") == body.email), None)
+    if not user or not check_password(body.password, user.get("password", "")):
         raise HTTPException(status_code=401, detail="Invalid credentials")
 
     token     = create_token(user["id"], user["name"], body.email)
@@ -181,6 +181,15 @@ def get_movie(movie_id: str):
     if not movie:
         raise HTTPException(status_code=404, detail="Movie not found")
     return movie
+
+
+@app.get("/api/movies/{movie_id}/recommendations", tags=["Movies"])
+def get_movie_recommendations(movie_id: str):
+    """
+    Get related movies based on genre overlap, prioritized by language and year.
+    """
+    movies = storage.read_json("movies.json")
+    return get_related_movies(movie_id, movies)
 
 
 @app.get("/api/movies/{movie_id}/aspects", tags=["Movies"])
@@ -242,11 +251,9 @@ def get_movie_reviews(movie_id: str):
 # ---------------------------------------------------------------------------
 @app.get("/api/recommendations/{user_id}", tags=["Recommendations"])
 def get_user_recommendations(user_id: str):
-    users = storage.read_json("users.json")
-    user  = next((u for u in users if u["id"] == user_id), None)
-    if not user:
-        raise HTTPException(status_code=404, detail="User not found")
-
+    # We no longer strictly check if user exists in users.json 
+    # to be resilient against database refreshes/seedings.
+    # The recommender only needs the user's reviews and the movie list.
     reviews      = storage.read_json("reviews.json")
     user_reviews = [r for r in reviews if r["user_id"] == user_id]
     movies       = storage.read_json("movies.json")

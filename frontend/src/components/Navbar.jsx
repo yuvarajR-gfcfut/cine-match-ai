@@ -68,14 +68,13 @@ export default function Navbar() {
                 {/* Left: Logo + Nav links */}
                 <div className="flex items-center gap-8">
                     <Link to="/" className="text-2xl md:text-3xl font-extrabold tracking-tighter text-red-600 uppercase flex items-center gap-1">
-                        OTT<span className="text-white font-light"> Recommendations</span>
+                        Cine<span className="text-white font-light">Match</span>
                     </Link>
 
                     {user && !searchOpen && (
                         <div className="hidden md:flex gap-6 text-sm font-medium text-gray-300">
                             <Link to="/" className={`hover:text-white transition ${location.pathname === '/' ? 'text-white font-bold' : ''}`}>Home</Link>
                             <Link to="/recommendations" className={`hover:text-white transition ${location.pathname === '/recommendations' ? 'text-white font-bold' : ''}`}>For You</Link>
-                            <Link to="/insights" className={`hover:text-white transition ${location.pathname === '/insights' ? 'text-white font-bold' : ''}`}>Insights</Link>
                         </div>
                     )}
                 </div>
